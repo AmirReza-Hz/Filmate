@@ -1,0 +1,172 @@
+2026-12-10 19:39:24 - ERROR - Infinity polling exception: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8882717413:***********************************/getMe (Caused by NewConnectionError("HTTPSConnection(host='api.telegram.org', port=443): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-12-10 19:39:30 - ERROR - Infinity polling exception: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8882717413:***********************************/getMe (Caused by NewConnectionError("HTTPSConnection(host='api.telegram.org', port=443): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-12-10 19:39:35 - ERROR - Infinity polling exception: HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8882717413:***********************************/getMe (Caused by NewConnectionError("HTTPSConnection(host='api.telegram.org', port=443): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-12-10 19:39:46 - INFO - User 1404375483 returned to main menu
+2026-12-10 19:39:50 - INFO - User 1404375483 requested movies menu
+2026-12-10 19:39:50 - INFO - User 1404375483 accessed movies menu with active subscription
+2026-12-10 19:39:52 - INFO - User 1404375483 opened latest movies
+2026-12-10 19:39:55 - INFO - Latest movies API response received for user 1404375483
+2026-12-10 19:39:55 - INFO - Latest movie 'The Gallerist' saved to database
+2026-12-10 19:39:55 - INFO - Latest movie 'Violent Night 2' saved to database
+2026-12-10 19:39:55 - INFO - Latest movie 'The Man with the Bag' saved to database
+2026-12-10 19:39:55 - INFO - Latest movie 'Behemoth!' saved to database
+2026-12-10 19:39:55 - INFO - Latest movie 'In a Holidaze' saved to database
+2026-12-10 19:39:55 - INFO - Latest movie 'The Hunchback, Soul of Paris' saved to database
+2026-12-10 19:39:55 - INFO - Latest movie 'The Further Mis-Adventures of Cliff Booth' saved to database
+2026-12-10 19:39:55 - INFO - Latest movie 'Hexed' saved to database
+2026-12-10 19:39:55 - INFO - Latest movie 'Way of the Warrior Kid' saved to database
+2026-12-10 19:39:55 - INFO - Latest movie 'Focker-In-Law' saved to database
+2026-12-10 19:39:55 - INFO - Latest movie 'Steps' saved to database
+2026-12-10 19:39:55 - INFO - Latest movie 'Ruff and Tuff Kanya' saved to database
+2026-12-10 19:39:55 - INFO - Latest movie 'Josephine' saved to database
+2026-12-10 19:39:55 - INFO - Latest movie 'Madden' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'The Hunger Games: Sunrise on the Reaping' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'The Bodyguard' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Zeta' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Paper Tiger' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Heartland' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Allen' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Bara till jul' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Ebenezer: A Christmas Carol' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Clashing Through the Snow' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Confession' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'How to Rob a Bank' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Being Heumann' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'I Play Rocky' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Drummer Boy' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Archangel' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'A Dog's Perfect Christmas' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Club Kid' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Godzilla Minus Zero' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'The Cat in the Hat' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'A Story of Derry' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Wild Horse Nine' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Cruzados' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'The Mongoose' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'The Mosquito Bowl' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Breeder' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Drive - The Pretenders' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'A Talent for Murder' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Ghosts: The Possession of Button House' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Magazine' saved to database
+2026-12-10 19:39:56 - INFO - Latest movie 'Surviving Hurricane Otis' saved to database
+2026-12-10 19:39:57 - INFO - Latest movie 'Wildwood' saved to database
+2026-12-10 19:39:57 - INFO - Latest movie 'Ali G: Who Iz I?' saved to database
+2026-12-10 19:39:57 - INFO - Latest movie 'Klara and the Sun' saved to database
+2026-12-10 19:39:57 - INFO - Latest movie 'Wicker' saved to database
+2026-12-10 19:39:57 - INFO - Latest movie 'Coward' saved to database
+2026-12-10 19:39:57 - INFO - Latest movie 'Clayface' saved to database
+2026-12-10 19:40:10 - INFO - User 1404375483 added 'The Gallerist' to favorites
+2026-12-10 19:40:15 - INFO - User 1404375483 returned to latest movie: The Gallerist
+2026-12-10 19:41:05 - INFO - User 1404375483 moved to next latest movie: Violent Night 2
+2026-12-10 19:41:12 - INFO - User 1404375483 added 'Violent Night 2' to favorites
+2026-12-10 19:41:23 - INFO - User 1404375483 returned to latest movie: Violent Night 2
+2026-12-10 19:41:46 - ERROR - Infinity polling exception: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=30)
+2026-12-10 19:41:52 - INFO - User 1404375483 tried to add an already favorited movie: Violent Night 2
+2026-12-10 19:46:55 - INFO - User 1404375483 opened latest movies
+2026-12-10 19:46:59 - INFO - Latest movies API response received for user 1404375483
+2026-12-10 19:46:59 - INFO - Latest movie 'The Gallerist' saved to database
+2026-12-10 19:46:59 - INFO - Latest movie 'Violent Night 2' saved to database
+2026-12-10 19:46:59 - INFO - Latest movie 'The Man with the Bag' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Behemoth!' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'In a Holidaze' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'The Hunchback, Soul of Paris' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'The Further Mis-Adventures of Cliff Booth' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Hexed' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Way of the Warrior Kid' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Focker-In-Law' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Steps' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Ruff and Tuff Kanya' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Josephine' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Madden' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'The Hunger Games: Sunrise on the Reaping' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'The Bodyguard' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Zeta' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Paper Tiger' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Heartland' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Allen' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Bara till jul' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Ebenezer: A Christmas Carol' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Clashing Through the Snow' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Confession' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'How to Rob a Bank' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Being Heumann' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'I Play Rocky' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Drummer Boy' saved to database
+2026-12-10 19:47:00 - INFO - Latest movie 'Archangel' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'A Dog's Perfect Christmas' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'Club Kid' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'Godzilla Minus Zero' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'The Cat in the Hat' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'A Story of Derry' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'Wild Horse Nine' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'Cruzados' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'The Mongoose' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'The Mosquito Bowl' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'Breeder' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'Drive - The Pretenders' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'A Talent for Murder' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'Ghosts: The Possession of Button House' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'Magazine' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'Surviving Hurricane Otis' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'Wildwood' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'Ali G: Who Iz I?' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'Klara and the Sun' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'Wicker' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'Coward' saved to database
+2026-12-10 19:47:01 - INFO - Latest movie 'Clayface' saved to database
+2026-12-10 19:47:06 - INFO - User 1404375483 requested details for latest movie: The Gallerist
+2026-12-10 19:47:58 - INFO - User 1404375483 opened popular movies
+2026-12-10 19:48:05 - INFO - Popular movies API response received for user 1404375483
+2026-12-10 19:48:05 - INFO - Movie 'You Can See Everything' saved to database
+2026-12-10 19:48:05 - INFO - Movie 'Clayface' saved to database
+2026-12-10 19:48:05 - INFO - Movie 'The Odyssey' saved to database
+2026-12-10 19:48:05 - INFO - Movie 'The Mosquito Bowl' saved to database
+2026-12-10 19:48:05 - INFO - Movie 'The Dog Stars' saved to database
+2026-12-10 19:48:05 - INFO - Movie 'Spider-Man: Brand New Day' saved to database
+2026-12-10 19:48:05 - INFO - Movie 'The Bodyguard' saved to database
+2026-12-10 19:48:05 - INFO - Movie 'Home Alone' saved to database
+2026-12-10 19:48:05 - INFO - Movie 'Whalefall' saved to database
+2026-12-10 19:48:05 - INFO - Movie 'The Hunchback, Soul of Paris' saved to database
+2026-12-10 19:48:05 - INFO - Movie 'The Hunger Games' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Holiday Ever After: A Disney World Wish Come True' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Dune' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Violent Night' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'The Muppet Show' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'La bola negra' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Heart of the Beast' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Obsession' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'National Lampoon's Christmas Vacation' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Steps' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Love Actually' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Project Hail Mary' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Wicker' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Breeder' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Resident Evil' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'The Hunger Games: The Ballad of Songbirds & Snakes' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'The End of Oak Street' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'The Invite' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Elf' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'The Holiday' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Way of the Warrior Kid' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Pride & Prejudice' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Dune: Part Two' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'Primetime' saved to database
+2026-12-10 19:48:06 - INFO - Movie 'A Dog's Perfect Christmas' saved to database
+2026-12-10 19:48:07 - INFO - Movie 'Wildwood' saved to database
+2026-12-10 19:48:07 - INFO - Movie 'How the Grinch Stole Christmas' saved to database
+2026-12-10 19:48:07 - INFO - Movie 'Home Alone 2: Lost in New York' saved to database
+2026-12-10 19:48:07 - INFO - Movie 'By Any Means' saved to database
+2026-12-10 19:48:07 - INFO - Movie 'The Grinch' saved to database
+2026-12-10 19:48:07 - INFO - Movie 'The Hunger Games: Catching Fire' saved to database
+2026-12-10 19:48:07 - INFO - Movie 'Die Hard' saved to database
+2026-12-10 19:48:07 - INFO - Movie 'Sense and Sensibility' saved to database
+2026-12-10 19:48:07 - INFO - Movie 'Verity' saved to database
+2026-12-10 19:48:07 - INFO - Movie 'Once Upon a Time in... Hollywood' saved to database
+2026-12-10 19:48:07 - INFO - Movie 'Red One' saved to database
+2026-12-10 19:48:07 - INFO - Movie 'The Social Reckoning' saved to database
+2026-12-10 19:48:07 - INFO - Movie 'Pressure' saved to database
+2026-12-10 19:48:07 - INFO - Movie 'The Muppet Christmas Carol' saved to database
+2026-12-10 19:48:07 - INFO - Movie 'The Shawshank Redemption' saved to database
+2026-12-10 19:48:07 - INFO - Displaying popular movie 'You Can See Everything' to user 1404375483
+2026-12-10 19:48:11 - INFO - User 1404375483 requested details for movie: You Can See Everything
