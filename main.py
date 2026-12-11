@@ -11,16 +11,21 @@ from filmate_DDL import *
 from filmate_DML import *
 from filmate_DQL import *
 import logging
+import os
+
+os.makedirs('logs', exist_ok=True)
+
 
 logging.basicConfig(
-    filename='filmate.log',
+    filename=os.path.join('logs', 'filmate.log'),
     level=logging.INFO,
     format='%(asctime)s - %(levelname)s - %(message)s',
     datefmt='%Y-%m-%d %H:%M:%S',
     encoding='utf-8'
 )
 
-Create_filmate_DataBase('Filmate_DB')
+Create_filmate_DataBase('Filmate')
+
 Create_User_Table()
 Create_Genre_Table()
 Create_Movie_Table()
@@ -294,10 +299,7 @@ def popular_movies(message):
     all_pop_movies_user[cid] = data['metas']
 
     for movie in all_pop_movies_user[cid]:
-        rating = movie['imdbRating']
-
-        if rating == '':
-            rating = None
+        rating = movie.get('imdb_rating') or 0.0
 
         movie_id = Save_Movie_Data(movie['name'], rating)
         logging.info(f"Movie '{movie['name']}' saved to database")
@@ -432,10 +434,7 @@ def latest_movie(message):
     all_latest_movie_user[cid] = data['metas']
 
     for movie in all_latest_movie_user[cid]:
-        rating = movie['imdbRating']
-
-        if rating == '':
-            rating = None
+        rating = movie.get('imdb_rating') or 0.0
 
         movie_id = Save_Movie_Data(movie['name'], rating)
         logging.info(f"Latest movie '{movie['name']}' saved to database")
@@ -527,7 +526,7 @@ def callback_handler(call):
             markup.add(InlineKeyboardButton(MOVIE_TEXTS['back_to_latest_movies'],callback_data='back_to_latest_movie'))
             return markup
 
-        bot.edit_message_caption(f'{MOVIE_TEXTS['movie_name']} : {latest_movie['name']}\n{MOVIE_TEXTS['description']} : {latest_movie['description']}\n{MOVIE_TEXTS['genre']} : {genre}\n{MOVIE_TEXTS['runtime']} : {latest_movie['runtime']}\n{MOVIE_TEXTS['release_year']} : {latest_movie['year']}\n{MOVIE_TEXTS['cast']} : {cast}\n{MOVIE_TEXTS['director']} : {director}\n{MOVIE_TEXTS['writer']} : {writer}', cid, mid, reply_markup=latest_information_keyboard())
+        bot.edit_message_caption(f'{MOVIE_TEXTS['movie_name']} {latest_movie['name']}\n{MOVIE_TEXTS['description']} {latest_movie['description']}\n{MOVIE_TEXTS['genre']} : {genre}\n{MOVIE_TEXTS['runtime']} {latest_movie['runtime']}\n{MOVIE_TEXTS['release_year']} {latest_movie['year']}\n{MOVIE_TEXTS['cast']} {cast}\n{MOVIE_TEXTS['director']} : {director}\n{MOVIE_TEXTS['writer']} {writer}', cid, mid, reply_markup=latest_information_keyboard())
 
     elif data == 'watch_trailer_latest_movies':
         bot.answer_callback_query(call_id, MOVIE_TEXTS['trailer_callback'])
@@ -566,6 +565,7 @@ def callback_handler(call):
 @bot.message_handler(func=lambda message: message.text == MOVIE_GENRE_TEXTS['genre_menu_prompt'])
 def movie_by_genre(message):
     cid = message.chat.id
+    logging.info(f"User {cid} opened movie genres menu")
     bot.send_message(cid, MOVIE_GENRE_TEXTS['genre_menu_prompt'], reply_markup=movie_by_genre_keyboard())
 
 def movie_by_genre_keyboard():
@@ -599,12 +599,14 @@ def callback_handler(call):
 
     if data == 'back_to_movie_genre':
         bot.answer_callback_query(call_id, MOVIE_GENRE_TEXTS['genre_menu_prompt'])
+        logging.info(f"User {cid} returned to movie genres menu")
         bot.delete_message(cid, mid)
         bot.send_message(cid, MOVIE_GENRE_TEXTS['genre_menu_prompt'], reply_markup=movie_by_genre_keyboard())
 
     elif data == 'back_movie_genres':
         bot.answer_callback_query(call_id, MOVIE_GENRE_TEXTS['back_button'])
         movie_genre = all_movie_genre_user[cid][number_of_movie_genre[cid]]
+        logging.info(f"User {cid} returned to genre movie: {movie_genre['name']}")
         genre = '/'.join(movie_genre['genres'])
 
         bot.edit_message_media(media=types.InputMediaPhoto(
@@ -615,17 +617,17 @@ def callback_handler(call):
     elif data.endswith('_movies'):
         genre_name = data.removesuffix('_movies')
         bot.answer_callback_query(call_id, f"{MOVIE_GENRE_TEXTS['genre_selected']} {genre_name}")
+        logging.info(f"User {cid} selected movie genre: {genre_name}")
         response = requests.get(Base_URL + f'/catalog/movie/top/genre={genre_name}.json')
         data = response.json()
+        logging.info(f"Genre movies API response received for user {cid}")
         all_movie_genre_user[cid] = data['metas']
 
         for movie in all_movie_genre_user[cid]:
-            rating = movie['imdbRating']
-
-            if rating == '':
-                rating = None
+            rating = movie.get('imdb_rating') or 0.0
 
             movie_id = Save_Movie_Data(movie['name'], rating)
+            logging.info(f"Genre movie '{movie['name']}' saved to database")
 
             for genre_name in movie['genres']:
                 genre_id = Read_Genre_ID_By_Name(genre_name)
@@ -637,6 +639,7 @@ def callback_handler(call):
         movie_genre = all_movie_genre_user[cid][0]
         genre = '/'.join(movie_genre['genres'])
 
+        logging.info(f"Displaying genre movie '{movie_genre['name']}' to user {cid}")
         bot.edit_message_media(media=types.InputMediaPhoto(
             media=movie_genre['poster'],
             caption=f"{MOVIE_TEXTS['movie_name']} :{movie_genre['name']}\n{MOVIE_TEXTS['release_year']} : {movie_genre['releaseInfo']}\n{MOVIE_TEXTS['genre']} : {genre}\n"), chat_id=cid, message_id=mid, reply_markup=movie_genre_keyboard()
@@ -646,6 +649,7 @@ def callback_handler(call):
             bot.answer_callback_query(call_id, MOVIE_TEXTS['next_page'])
             number_of_movie_genre[cid] += 1
             movie_genre = all_movie_genre_user[cid][number_of_movie_genre[cid]]
+            logging.info(f"User {cid} moved to next genre movie: {movie_genre['name']}")
             genre = '/'.join(movie_genre['genres'])
     
             bot.edit_message_media(media=types.InputMediaPhoto(
@@ -657,6 +661,7 @@ def callback_handler(call):
         bot.answer_callback_query(call_id, MOVIE_TEXTS['previous_page'])
         number_of_movie_genre[cid] -= 1
         movie_genre = all_movie_genre_user[cid][number_of_movie_genre[cid]]
+        logging.info(f"User {cid} moved to previous genre movie: {movie_genre['name']}")
         genre = '/'.join(movie_genre['genres'])
 
         bot.edit_message_media(media=types.InputMediaPhoto(
@@ -674,17 +679,21 @@ def callback_handler(call):
 
             if movie_id is not None:
                 Save_Favorite_Data(cid, movie_id)
+                logging.info(f"User {cid} added '{movie_genre['name']}' to favorites")
                 f_movies[cid].append(movie_genre)
                 bot.answer_callback_query(call_id, MOVIE_TEXTS['movie_added_to_favorites'])
             else:
+                logging.warning(f"Movie '{movie_genre['name']}' not found in database for user {cid}")
                 bot.answer_callback_query(call_id, MOVIE_TEXTS['movie_not_found_in_database'])
         else:
+            logging.info(f"User {cid} tried to add an already favorited movie: {movie_genre['name']}")
             bot.answer_callback_query(call_id, MOVIE_TEXTS['movie_added_to_favorites_last'])
         
     elif data == 'more_details_movie_genre':
         bot.answer_callback_query(call_id, MOVIE_TEXTS['more_details'])
 
         movie_genre = all_movie_genre_user[cid][number_of_movie_genre[cid]]
+        logging.info(f"User {cid} requested details for genre movie: {movie_genre['name']}")
 
         cast = '/'.join(movie_genre['cast'])
         director = ''.join(movie_genre['director'])
@@ -703,8 +712,10 @@ def callback_handler(call):
         movie_genre = all_movie_genre_user[cid][number_of_movie_genre[cid]]
 
         movie_id = movie_genre['id']
+        logging.info(f"User {cid} requested trailer for genre movie {movie_id}")
         response = requests.get(Base_URL + f'/meta/movie/{movie_id}.json')
         data = response.json()
+        logging.info(f"Trailer API response received for movie {movie_id}, user {cid}")
         meta = data['meta']
         trailer_id = meta['trailers'][0]['source']
         trailer_url = f'https://www.youtube.com/watch?v={trailer_id}'
@@ -716,6 +727,7 @@ def callback_handler(call):
             return markup
 
         bot.edit_message_caption(MOVIE_TEXTS['trailer_callback'], cid, mid, reply_markup=trailer_movie_genre_keyboard())
+        logging.info(f"Trailer link displayed for genre movie {movie_id} to user {cid}")
 
 #----------------------------------------------------------------------------------------------
 
@@ -746,6 +758,7 @@ def back_movie_search():
 @bot.message_handler(func=lambda message: message.text == NAVIGATION_TEXTS['movie_search'])
 def movie_search(message):
     cid = message.chat.id
+    logging.info(f"User {cid} started movie search")
     bot.send_message(cid, MOVIE_SEARCH_TEXTS['search_prompt'])
     user_steps[cid] = 'FN'
 
@@ -753,17 +766,17 @@ def movie_search(message):
 def search_movie(message):
     cid = message.chat.id
     movie_name = message.text
+    logging.info(f"User {cid} searched for movie: {movie_name}")
     response = requests.get(Base_URL + f'/catalog/movie/top/search={movie_name}.json')
     data = response.json()
+    logging.info(f"Movie search API response received for user {cid}")
     all_search_movie[cid] = data['metas']
 
     for movie in all_search_movie[cid]:
-        rating = movie.get('imdbRating')
-
-        if rating == '':
-            rating = None
+        rating = movie.get('imdb_rating') or 0.0
 
         movie_id = Save_Movie_Data(movie['name'], rating)
+        logging.info(f"Search result movie '{movie['name']}' saved to database")
 
         genres = movie.get('genre', [])
         
@@ -777,6 +790,7 @@ def search_movie(message):
     user_steps.pop(cid)
 
     if len(all_search_movie[cid]) == 0:
+        logging.warning(f"No movie found for search by user {cid}: {movie_name}")
         bot.send_message(cid, MOVIE_SEARCH_TEXTS['movie_not_found'])
     elif len(all_search_movie[cid]) == 1:
         all_movie = all_search_movie[cid][0]
@@ -788,6 +802,7 @@ def search_movie(message):
         
         genre = '/'.join(meta['genre'])
 
+        logging.info(f"Displaying search result '{meta['name']}' to user {cid}")
         bot.send_photo(cid, photo=meta['poster'], caption=f' {MOVIE_TEXTS['movie_name']} :{meta['name']}\n{MOVIE_TEXTS['release_year']} : {meta['releaseInfo']}\n{MOVIE_TEXTS['genre']} : {genre}\n', reply_markup=movie_search_keyboard_one())
         
     elif len(all_search_movie[cid]) > 1:
@@ -800,7 +815,7 @@ def search_movie(message):
 
         genre = '/'.join(meta['genre'])
 
-    
+        logging.info(f"Displaying search result '{meta['name']}' to user {cid}")
         bot.send_photo(cid, photo=meta['poster'], caption=f'{MOVIE_TEXTS['movie_name']} :{meta['name']}\n{MOVIE_TEXTS['release_year']} : {meta['releaseInfo']}\n{MOVIE_TEXTS['genre']} : {genre}\n', reply_markup=movie_search_keyboard_many())
 
 
@@ -821,17 +836,21 @@ def callback_handler(call):
 
             if movie_id is not None:
                 Save_Favorite_Data(cid, movie_id)
+                logging.info(f"User {cid} added '{all_movie['name']}' to favorites")
                 f_movies[cid].append(all_movie)
                 bot.answer_callback_query(call_id, MOVIE_TEXTS['movie_added_to_favorites'])
             else:
+                logging.warning(f"Movie '{all_movie['name']}' not found in database for user {cid}")
                 bot.answer_callback_query(call_id, MOVIE_TEXTS['movie_not_found_in_database'])
         else:
+            logging.info(f"User {cid} tried to add an already favorited movie: {all_movie['name']}")
             bot.answer_callback_query(call_id, MOVIE_TEXTS['movie_added_to_favorites_last'])
             
     elif data == 'more_details_movie_search':
         bot.answer_callback_query(call_id, MOVIE_TEXTS['more_details'])
 
         all_movie = all_search_movie[cid][number_of_search_movie[cid]]
+        logging.info(f"User {cid} requested details for search movie: {all_movie['name']}")
 
         movie_id = all_movie['id']
         response = requests.get(Base_URL + f'/meta/movie/{movie_id}.json')                          
@@ -849,8 +868,10 @@ def callback_handler(call):
         all_movie = all_search_movie[cid][number_of_search_movie[cid]]
 
         movie_id = all_movie['id']
+        logging.info(f"User {cid} requested trailer for search movie {movie_id}")
         response = requests.get(Base_URL + f'/meta/movie/{movie_id}.json')
         data = response.json()
+        logging.info(f"Trailer API response received for movie {movie_id}, user {cid}")
         meta = data['meta']
         trailer_id = meta['trailers'][0]['source']
         trailer_url = f'https://www.youtube.com/watch?v={trailer_id}'
@@ -862,6 +883,7 @@ def callback_handler(call):
             return markup
 
         bot.edit_message_caption(MOVIE_TEXTS['trailer_callback'], cid, mid, reply_markup=trailer_movie_genre_keyboard())
+        logging.info(f"Trailer link displayed for search movie {movie_id} to user {cid}")
 
 
     
@@ -869,6 +891,7 @@ def callback_handler(call):
         bot.answer_callback_query(call_id, MOVIE_TEXTS['next_page'])
         number_of_search_movie[cid] += 1
         all_movie = all_search_movie[cid][number_of_search_movie[cid]]
+        logging.info(f"User {cid} moved to next search movie: {all_movie['name']}")
 
         movie_id = all_movie['id']
         response = requests.get(Base_URL + f'/meta/movie/{movie_id}.json')
@@ -877,6 +900,7 @@ def callback_handler(call):
 
         genre = '/'.join(meta['genre'])
 
+        logging.info(f"Displaying search movie '{meta['name']}' to user {cid}")
         bot.edit_message_media(media=types.InputMediaPhoto(
             media=meta['poster'],
             caption=f'{MOVIE_TEXTS['movie_name']} {meta['name']}\n{MOVIE_TEXTS['release_year']} {meta['releaseInfo']}\n{MOVIE_TEXTS['genre']} {genre}\n'), chat_id=cid, message_id=mid, reply_markup=movie_search_keyboard_many()
@@ -886,6 +910,7 @@ def callback_handler(call):
         bot.answer_callback_query(call_id, MOVIE_TEXTS['previous_page'])
         number_of_search_movie[cid] -= 1
         all_movie = all_search_movie[cid][number_of_search_movie[cid]]
+        logging.info(f"User {cid} moved to previous search movie: {all_movie['name']}")
 
         movie_id = all_movie['id']
         response = requests.get(Base_URL + f'/meta/movie/{movie_id}.json')
@@ -894,6 +919,7 @@ def callback_handler(call):
 
         genre = '/'.join(meta['genre'])
 
+        logging.info(f"Displaying search movie '{meta['name']}' to user {cid}")
         bot.edit_message_media(media=types.InputMediaPhoto(
             media=meta['poster'],
             caption=f'{MOVIE_TEXTS['movie_name']} {meta['name']}\n{MOVIE_TEXTS['release_year']} {meta['releaseInfo']}\n{MOVIE_TEXTS['genre']} {genre}\n'), chat_id=cid, message_id=mid, reply_markup=movie_search_keyboard_many()
@@ -901,11 +927,13 @@ def callback_handler(call):
     elif data == 'back_to_movie_search':
         bot.answer_callback_query(call_id, MOVIE_SEARCH_TEXTS['back_to_movie_search'])
         all_movie = all_search_movie[cid][number_of_search_movie[cid]]
+        logging.info(f"User {cid} returned to search movie: {all_movie['name']}")
 
         movie_id = all_movie['id']
         response = requests.get(Base_URL + f'/meta/movie/{movie_id}.json')
         data = response.json()
         meta = data['meta']
+        logging.info(f"Displaying search movie '{meta['name']}' again to user {cid}")
 
         genre = '/'.join(meta['genre'])
 
@@ -1069,11 +1097,14 @@ def movie_search(message):
 @bot.message_handler(func=lambda message: message.text == NAVIGATION_TEXTS['favorite_movies'] )
 def favorite_movies(message):
     cid = message.chat.id
+    logging.info(f"User {cid} opened favorites menu")
     favorites = Read_Favorite_Data_By_User_ID(cid)
     if favorites:
         text = '\n• '.join(film[1] for film in favorites)
+        logging.info(f"Displaying {len(favorites)} favorite movies to user {cid}")
         bot.send_message(cid, f"{FAVORITES_TEXTS['favorite_movies_title']}\n{'• ' + text}\n{FAVORITES_TEXTS['delete_instruction']}", reply_markup=delete_from_favorite_movies(favorites))
     else:
+        logging.info(f"User {cid} has no favorite movies")
         bot.send_message(cid,FAVORITES_TEXTS['empty_favorites'])
 
 def delete_from_favorite_movies(favorite):
@@ -1092,8 +1123,11 @@ def delete_movie_handler(call):
     data = call.data
 
     movie_id = int(call.data.split('_')[-1])
+    logging.info(f"User {cid} requested removal of favorite movie ID {movie_id}")
     Delete_Favorite_Data(cid, movie_id)
+    logging.info(f"Movie ID {movie_id} removed from favorites of user {cid}")
     favorites = Read_Favorite_Data_By_User_ID(cid)
+    logging.info(f"Updated favorites list retrieved for user {cid}: {len(favorites)} movies")
     bot.answer_callback_query(call_id, FAVORITES_TEXTS['movie_removed_from_favorites'])
 
     if favorites:
@@ -1107,22 +1141,22 @@ def delete_movie_handler(call):
 @bot.message_handler(func=lambda message: message.text == 'سریال های مورد علاقه')
 def favorite_series(message):
     cid = message.chat.id
-    bot.send_message(cid, 'سریال های مورد علاقه :', reply_markup=delete_from_favorite_series())
+    bot.send_message(cid, NAVIGATION_TEXTS['series_coming_soon'])
 
-def delete_from_favorite_series():
-    markup = InlineKeyboardMarkup()
-    markup.add(InlineKeyboardButton('حذف از علاقه مندی ها', callback_data='delete_from_favorite_series'))
-    return markup
+# def delete_from_favorite_series():
+#     markup = InlineKeyboardMarkup()
+#     markup.add(InlineKeyboardButton('حذف از علاقه مندی ها', callback_data='delete_from_favorite_series'))
+#     return markup
 
-@bot.callback_query_handler(func=lambda call: call.data in ['delete_from_favorite_series'])
-def callback_handler(call):
-    call_id = call.id
-    cid = call.message.chat.id
-    mid = call.message.message_id
-    data = call.data
-    if data == 'delete_from_favorite_series':
-        bot.answer_callback_query(call.id, 'حذف از علاقه مندی ها')
-        bot.edit_message_text('سریال مورد نظر رو برای حذف کردن انتخاب کن', cid, mid, reply_markup=None)
+# @bot.callback_query_handler(func=lambda call: call.data in ['delete_from_favorite_series'])
+# def callback_handler(call):
+#     call_id = call.id
+#     cid = call.message.chat.id
+#     mid = call.message.message_id
+#     data = call.data
+#     if data == 'delete_from_favorite_series':
+#         bot.answer_callback_query(call.id, 'حذف از علاقه مندی ها')
+#         bot.edit_message_text('سریال مورد نظر رو برای حذف کردن انتخاب کن', cid, mid, reply_markup=None)
 
 #==============================================================================================
 #زیر منوی حساب کاربری
@@ -1132,6 +1166,7 @@ user_data = dict()
 @bot.message_handler(func=lambda message: message.text in [NAVIGATION_TEXTS['register']])
 def user_name_handler(message):
     cid = message.chat.id
+    logging.info(f"User {cid} started registration")
 
     user = Read_User_Data(cid)
 
@@ -1140,6 +1175,7 @@ def user_name_handler(message):
         bot.send_message(cid, ACCOUNT_TEXTS['enter_full_name'])
         user_steps[cid] = 'UN'
     else:
+        logging.warning(f"User {cid} tried to register but is already registered")
         bot.send_message(cid, ACCOUNT_TEXTS['already_registered'])
         user_steps.pop(cid)
 
@@ -1151,6 +1187,7 @@ def phone_number_handler(message):
         bot.send_message(cid, ACCOUNT_TEXTS['enter_phone_number'])
         user_steps[cid] = 'PN'
     else:
+        logging.warning(f"User {cid} entered an invalid name")
         bot.send_message(cid, ACCOUNT_TEXTS['name_cannot_contain_numbers'])
 
 @bot.message_handler(func=lambda message: user_steps.get(message.chat.id) == 'PN')
@@ -1161,6 +1198,7 @@ def email_handler(message):
         bot.send_message(cid, ACCOUNT_TEXTS['enter_email'])
         user_steps[cid] = 'EM'
     else:
+        logging.warning(f"User {cid} entered an invalid phone number")
         bot.send_message(cid, ACCOUNT_TEXTS['invalid_phone_number'])
 
 @bot.message_handler(func=lambda message: user_steps.get(message.chat.id) == 'EM')
@@ -1172,25 +1210,30 @@ def confirm_loggin(message):
         user_steps.pop(cid)
 
         Save_User_Data(cid, user_data[cid]['name'], user_data[cid]['phone_number'], user_data[cid]['email'])
+        logging.info(f"User {cid} successfully registered")
         user_data.pop(cid)
-
     else:
+        logging.warning(f"User {cid} entered an invalid email")
         bot.send_message(cid, ACCOUNT_TEXTS['invalid_email'] )
 
 @bot.message_handler(func=lambda message: message.text in [NAVIGATION_TEXTS['account_info']])
 def user_info_handler(message):
     cid = message.chat.id
+    logging.info(f"User {cid} opened account information")
 
     user = Read_User_Data(cid)
 
     if user is not None:
+        logging.info(f"Displaying account information to user {cid}")
         bot.send_message(cid, f"{ACCOUNT_TEXTS['your_name']} : {user[1]}\n{ACCOUNT_TEXTS['your_phone_number']} {user[2]}\n{ACCOUNT_TEXTS['your_email']} {user[3]}")
     else:
+        logging.warning(f"User {cid} requested account information without being registered")
         bot.send_message(cid, ACCOUNT_TEXTS['not_registered'])
 
 @bot.message_handler(func=lambda message: message.text in [NAVIGATION_TEXTS['edit_account']])
 def edit_handler(message):
     cid = message.chat.id
+    logging.info(f"User {cid} opened account edit menu")
     keyboard = ReplyKeyboardMarkup(resize_keyboard=True)
     keyboard.add(ACCOUNT_TEXTS['change_phone_number'], ACCOUNT_TEXTS['change_name'])
     keyboard.add(ACCOUNT_TEXTS['change_email'])
@@ -1201,15 +1244,17 @@ def edit_handler(message):
 def edit_info_handler(mesaage):
     text = mesaage.text
     if text == ACCOUNT_TEXTS['change_name']:
+        logging.info(f"User {mesaage.chat.id} selected name editing")
         cid = mesaage.chat.id
-
         user = Read_User_Data(cid)
 
         if user is not None:
+            logging.info(f"User {cid} started changing account name")
             bot.send_message(cid, ACCOUNT_TEXTS['enter_new_name'])
             user_steps[cid] = 'NUN'
         else:
             cid = mesaage.chat.id
+            logging.warning(f"Unregistered user {cid} tried to change account name")
             bot.send_message(cid, ACCOUNT_TEXTS['not_registered'])
                 
     @bot.message_handler(func=lambda mesaage: user_steps.get(mesaage.chat.id) == 'NUN')
@@ -1218,25 +1263,30 @@ def edit_info_handler(mesaage):
             cid = mesaage.chat.id
 
             Update_User_Name(mesaage.text, cid)
+            logging.info(f"User {cid} successfully updated account name")
 
             bot.send_message(cid, ACCOUNT_TEXTS['new_name_registered'])
             user_steps.pop(cid)
 
         else:
             cid = mesaage.chat.id
+            logging.warning(f"User {cid} entered an invalid new name")
             bot.send_message(cid, ACCOUNT_TEXTS['name_cannot_contain_numbers'])
         
 
     if text == ACCOUNT_TEXTS['change_phone_number']:
+        logging.info(f"User {mesaage.chat.id} selected phone number editing")
         cid = mesaage.chat.id
 
         user = Read_User_Data(cid)
 
         if user is not None:
+            logging.info(f"User {cid} started changing phone number")
             bot.send_message(cid, ACCOUNT_TEXTS['enter_new_phone_number'])
             user_steps[cid] = 'NPHN'
         else:
             cid = mesaage.chat.id
+            logging.warning(f"Unregistered user {cid} tried to change phone number")
             bot.send_message(cid, ACCOUNT_TEXTS['not_registered'])
     @bot.message_handler(func=lambda mesaage: user_steps.get(mesaage.chat.id) == 'NPHN')
     def new_phone_number(mesaage):
@@ -1244,24 +1294,29 @@ def edit_info_handler(mesaage):
             cid = mesaage.chat.id
 
             Update_User_Phone_Number(mesaage.text, cid)
+            logging.info(f"User {cid} successfully updated phone number")
 
             bot.send_message(cid, ACCOUNT_TEXTS['new_phone_registered'])
             user_steps.pop(cid)
         else:
             cid = mesaage.chat.id
+            logging.warning(f"User {cid} entered an invalid new phone number")
             bot.send_message(cid, ACCOUNT_TEXTS['invalid_phone_number'])
 
 
     if text == ACCOUNT_TEXTS['change_email']: 
+        logging.info(f"User {mesaage.chat.id} selected email editing")
         cid = mesaage.chat.id
 
         user = Read_User_Data(cid)
 
         if user is not None:
+            logging.info(f"User {cid} started changing email")
             bot.send_message(cid, ACCOUNT_TEXTS['enter_new_email'])
             user_steps[cid] = 'NEM'
         else:
             cid = mesaage.chat.id
+            logging.warning(f"Unregistered user {cid} tried to change email")
             bot.send_message(cid, ACCOUNT_TEXTS['not_registered'])
     @bot.message_handler(func=lambda mesaage: user_steps.get(mesaage.chat.id) == 'NEM')
     def new_email_number(mesaage):
@@ -1269,11 +1324,13 @@ def edit_info_handler(mesaage):
         if mesaage.text[-10:] == '@gmail.com':
 
             Update_User_Email(mesaage.text, cid)
+            logging.info(f"User {cid} successfully updated email")
 
             bot.send_message(cid, ACCOUNT_TEXTS['new_email_registered'])
             user_steps.pop(cid)
         else:
             cid = mesaage.chat.id
+            logging.warning(f"User {cid} entered an invalid new email")
             bot.send_message(cid, ACCOUNT_TEXTS['invalid_email'])
 #==============================================================================================
 #زیر منوی اشتراک
@@ -1293,12 +1350,16 @@ def Has_Active_Subscription(user_id):
 @bot.message_handler(func=lambda message: message.text == NAVIGATION_TEXTS['subscription_plans'])
 def subscription(message):
     cid = message.chat.id
+    logging.info(f"User {cid} opened subscription plans")
     if Read_User_Data(cid) is not None:
         if Has_Active_Subscription(cid):
+            logging.info(f"User {cid} already has an active subscription")
             bot.send_message(cid, SUBSCRIPTION_TEXTS['already_have_active_subscription'])
             return
+        logging.info(f"Displaying subscription plans to user {cid}")
         bot.send_message(cid, SUBSCRIPTION_TEXTS['plans_prompt'], reply_markup=subscription_keyboard())
     else:
+        logging.warning(f"Unregistered user {cid} tried to access subscription plans")
         bot.send_message(cid, SUBSCRIPTION_TEXTS['not_registered'])
 
 def subscription_keyboard():
@@ -1334,9 +1395,11 @@ def callback_handler(call):
     data = call.data
     if data == 'back_sub':
         bot.answer_callback_query(call_id, SUBSCRIPTION_TEXTS['subscription_menu_callback'])
+        logging.info(f"User {cid} returned to subscription plans")
         bot.edit_message_text(SUBSCRIPTION_TEXTS['plans_callback'], cid, mid, reply_markup=subscription_keyboard())
     elif data == 'sub_one_month':
         bot.answer_callback_query(call.id, SUBSCRIPTION_TEXTS['one_month_callback'])
+        logging.info(f"User {cid} selected one-month subscription")
         bot.edit_message_text(SUBSCRIPTION_TEXTS['one_month_price'], cid, mid, reply_markup=one_subscription_price_keyboard())
         subscriptions[cid] = {
             'plan': 1,
@@ -1346,6 +1409,7 @@ def callback_handler(call):
         }
     elif data == 'sub_three_month':
         bot.answer_callback_query(call.id, SUBSCRIPTION_TEXTS['three_months_callback'])
+        logging.info(f"User {cid} selected three-month subscription")
         bot.edit_message_text(SUBSCRIPTION_TEXTS['three_months_price'], cid, mid, reply_markup=three_subscription_price_keyboard())
         subscriptions[cid] = {
             'plan': 3,
@@ -1355,6 +1419,7 @@ def callback_handler(call):
         }
     elif data == 'sub_six_month':
         bot.answer_callback_query(call.id, SUBSCRIPTION_TEXTS['six_months_callback'])
+        logging.info(f"User {cid} selected six-month subscription")
         bot.edit_message_text(SUBSCRIPTION_TEXTS['six_months_price'], cid, mid, reply_markup=six_subscription_price_keyboard())
         subscriptions[cid] = {
             'plan': 6,
@@ -1366,14 +1431,17 @@ def callback_handler(call):
 
     elif data == 'confirm_purchase_one_subscription':
         bot.answer_callback_query(call.id, SUBSCRIPTION_TEXTS['buy_one_month'])
+        logging.info(f"User {cid} confirmed one-month subscription purchase")
         payment_gateway(cid)
 
     elif data == 'confirm_purchase_three_subscription':
         bot.answer_callback_query(call.id, SUBSCRIPTION_TEXTS['buy_three_months'])
+        logging.info(f"User {cid} confirmed three-month subscription purchase")
         payment_gateway(cid)
 
     elif data == 'confirm_purchase_six_subscription':
         bot.answer_callback_query(call.id, SUBSCRIPTION_TEXTS['buy_six_months'])
+        logging.info(f"User {cid} confirmed six-month subscription purchase")
         payment_gateway(cid)
 
 #----------------------------------------------------------------------------------------------
@@ -1382,10 +1450,12 @@ def callback_handler(call):
 @bot.message_handler(func=lambda message: message.text == NAVIGATION_TEXTS['subscription_status'])
 def subscription_status(message):
     cid = message.chat.id
+    logging.info(f"User {cid} checked subscription status")
 
     subscription = Read_Subscription_Data_By_User_ID(cid)
 
     if subscription and subscription[2] == 'active':
+        logging.info(f"User {cid} has an active subscription")
 
         start_date = subscription[0]
         end_date = subscription[1]
@@ -1400,6 +1470,7 @@ def subscription_status(message):
         remaining = end_date - datetime.now()
 
         if remaining.total_seconds() > 0:
+            logging.info(f"User {cid} subscription is still valid")
             status_text = SUBSCRIPTION_TEXTS['active_status']
             remaining_text = SUBSCRIPTION_TEXTS['remaining_days'].format(remaining.days)
         else:
@@ -1408,6 +1479,7 @@ def subscription_status(message):
 
         bot.send_message(cid, f"{SUBSCRIPTION_TEXTS['your_subscription_status']}\n\n{SUBSCRIPTION_TEXTS['status_label']} {status_text}\n{SUBSCRIPTION_TEXTS['plan_label']} {plan_names[plan]}\n{SUBSCRIPTION_TEXTS['start_date_label']} {start_date.strftime('%Y/%m/%d')}\n{SUBSCRIPTION_TEXTS['end_date_label']} {end_date.strftime('%Y/%m/%d')}\n{SUBSCRIPTION_TEXTS['remaining_time_label']} {remaining_text}")
     else:
+        logging.warning(f"User {cid} has no active subscription")
         bot.send_message(cid, SUBSCRIPTION_TEXTS['no_active_subscription'])
 
 #==============================================================================================

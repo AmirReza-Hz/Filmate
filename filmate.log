@@ -170,3 +170,1098 @@
 2026-12-10 19:48:07 - INFO - Movie 'The Shawshank Redemption' saved to database
 2026-12-10 19:48:07 - INFO - Displaying popular movie 'You Can See Everything' to user 1404375483
 2026-12-10 19:48:11 - INFO - User 1404375483 requested details for movie: You Can See Everything
+2026-12-11 03:32:02 - INFO - Starting database creation: Filmate_DB
+2026-12-11 03:32:02 - INFO - Database 'Filmate_DB' created successfully
+2026-12-11 03:32:02 - INFO - Database connection closed
+2026-12-11 03:32:02 - INFO - Starting user table creation
+2026-12-11 03:32:02 - INFO - User table created successfully
+2026-12-11 03:32:02 - INFO - User table connection closed
+2026-12-11 03:32:02 - INFO - Starting genre table creation
+2026-12-11 03:32:02 - INFO - Genre table created successfully
+2026-12-11 03:32:02 - INFO - Genre table connection closed
+2026-12-11 03:32:02 - INFO - Starting movie table creation
+2026-12-11 03:32:02 - INFO - Movie table created successfully
+2026-12-11 03:32:02 - INFO - Movie table connection closed
+2026-12-11 03:32:02 - INFO - Starting movie_genre table creation
+2026-12-11 03:32:02 - INFO - Movie_genre table created successfully
+2026-12-11 03:32:02 - INFO - Movie_genre table connection closed
+2026-12-11 03:32:02 - INFO - Starting favorite table creation
+2026-12-11 03:32:02 - INFO - Favorite table created successfully
+2026-12-11 03:32:02 - INFO - Favorite table connection closed
+2026-12-11 03:32:02 - INFO - Starting subscription table creation
+2026-12-11 03:32:02 - INFO - Subscription table created successfully
+2026-12-11 03:32:02 - INFO - Subscription table connection closed
+2026-12-11 03:32:05 - INFO - User 1404375483 requested movies menu
+2026-12-11 03:32:05 - INFO - User 1404375483 started the bot
+2026-12-11 03:32:05 - INFO - Subscription data retrieved successfully for user_id=1404375483
+2026-12-11 03:32:05 - INFO - User 1404375483 accessed movies menu with active subscription
+2026-12-11 03:32:07 - INFO - User 1404375483 opened account menu
+2026-12-11 03:32:08 - INFO - User 1404375483 started registration
+2026-12-11 03:32:09 - INFO - User data retrieved successfully: user_id=1404375483
+2026-12-11 03:32:09 - WARNING - User 1404375483 tried to register but is already registered
+2026-12-11 03:32:09 - ERROR - Infinity polling exception: 1404375483
+2026-12-11 03:32:10 - INFO - User 1404375483 returned to main menu
+2026-12-11 03:32:13 - INFO - User 1404375483 opened subscription menu
+2026-12-11 03:32:14 - INFO - User 1404375483 opened subscription plans
+2026-12-11 03:32:14 - INFO - User data retrieved successfully: user_id=1404375483
+2026-12-11 03:32:14 - INFO - Subscription data retrieved successfully for user_id=1404375483
+2026-12-11 03:32:14 - INFO - User 1404375483 already has an active subscription
+2026-12-11 03:32:15 - INFO - User 1404375483 returned to main menu
+2026-12-11 03:32:17 - INFO - User 1404375483 opened subscription menu
+2026-12-11 03:32:18 - INFO - User 1404375483 checked subscription status
+2026-12-11 03:32:18 - INFO - Subscription data retrieved successfully for user_id=1404375483
+2026-12-11 03:32:18 - INFO - User 1404375483 has an active subscription
+2026-12-11 03:32:18 - INFO - User 1404375483 subscription is still valid
+2026-12-11 03:32:18 - INFO - User 1404375483 returned to main menu
+2026-12-11 03:33:12 - INFO - User 1404375483 opened favorites menu
+2026-12-11 03:33:13 - INFO - User 1404375483 returned to main menu
+2026-12-11 03:33:14 - INFO - User 1404375483 requested movies menu
+2026-12-11 03:33:14 - INFO - Subscription data retrieved successfully for user_id=1404375483
+2026-12-11 03:33:14 - INFO - User 1404375483 accessed movies menu with active subscription
+2026-12-11 03:33:15 - INFO - User 1404375483 returned to main menu
+2026-12-11 03:33:16 - INFO - User 1404375483 opened favorites menu
+2026-12-11 03:33:18 - INFO - User 1404375483 opened favorites menu
+2026-12-11 03:33:18 - INFO - Retrieved 2 favorite movies for user_id=1404375483
+2026-12-11 03:33:18 - INFO - Displaying 2 favorite movies to user 1404375483
+2026-12-11 03:33:19 - INFO - User 1404375483 requested removal of favorite movie ID 155
+2026-12-11 03:33:19 - INFO - Favorite deleted successfully: user_id=1404375483, movie_id=155
+2026-12-11 03:33:19 - INFO - Movie ID 155 removed from favorites of user 1404375483
+2026-12-11 03:33:19 - INFO - Retrieved 1 favorite movies for user_id=1404375483
+2026-12-11 03:33:19 - INFO - Updated favorites list retrieved for user 1404375483: 1 movies
+2026-12-11 03:33:20 - INFO - User 1404375483 requested removal of favorite movie ID 156
+2026-12-11 03:33:20 - INFO - Favorite deleted successfully: user_id=1404375483, movie_id=156
+2026-12-11 03:33:20 - INFO - Movie ID 156 removed from favorites of user 1404375483
+2026-12-11 03:33:20 - INFO - Retrieved 0 favorite movies for user_id=1404375483
+2026-12-11 03:33:20 - INFO - Updated favorites list retrieved for user 1404375483: 0 movies
+2026-12-11 03:33:21 - INFO - User 1404375483 returned to main menu
+2026-12-11 03:33:39 - INFO - User 1404375483 requested movies menu
+2026-12-11 03:33:39 - INFO - Subscription data retrieved successfully for user_id=1404375483
+2026-12-11 03:33:39 - INFO - User 1404375483 accessed movies menu with active subscription
+2026-12-11 03:33:40 - INFO - User 1404375483 opened popular movies
+2026-12-11 03:33:42 - INFO - Popular movies API response received for user 1404375483
+2026-12-11 03:33:42 - INFO - Movie 'You Can See Everything' saved successfully with ID 774
+2026-12-11 03:33:42 - INFO - Movie 'You Can See Everything' saved to database
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'Documentary'
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'Biography'
+2026-12-11 03:33:42 - INFO - Movie 'Clayface' saved successfully with ID 775
+2026-12-11 03:33:42 - INFO - Movie 'Clayface' saved to database
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Horror'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=775, genre_id=4
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'Sci-Fi'
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:33:42 - INFO - Movie 'The Odyssey' saved successfully with ID 776
+2026-12-11 03:33:42 - INFO - Movie 'The Odyssey' saved to database
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=776, genre_id=1
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=776, genre_id=3
+2026-12-11 03:33:42 - INFO - Movie 'The Mosquito Bowl' saved successfully with ID 777
+2026-12-11 03:33:42 - INFO - Movie 'The Mosquito Bowl' saved to database
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=777, genre_id=3
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'History'
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'War'
+2026-12-11 03:33:42 - INFO - Movie 'The Dog Stars' saved successfully with ID 778
+2026-12-11 03:33:42 - INFO - Movie 'The Dog Stars' saved to database
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=778, genre_id=1
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'Sci-Fi'
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:33:42 - INFO - Movie 'Spider-Man: Brand New Day' saved successfully with ID 779
+2026-12-11 03:33:42 - INFO - Movie 'Spider-Man: Brand New Day' saved to database
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=779, genre_id=1
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:42 - INFO - Movie 'The Bodyguard' saved successfully with ID 780
+2026-12-11 03:33:42 - INFO - Movie 'The Bodyguard' saved to database
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=780, genre_id=2
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=780, genre_id=3
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=780, genre_id=5
+2026-12-11 03:33:42 - INFO - Movie 'Home Alone' saved successfully with ID 781
+2026-12-11 03:33:42 - INFO - Movie 'Home Alone' saved to database
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=781, genre_id=2
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:33:42 - INFO - Movie 'Whalefall' saved successfully with ID 782
+2026-12-11 03:33:42 - INFO - Movie 'Whalefall' saved to database
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=782, genre_id=3
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Horror'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=782, genre_id=4
+2026-12-11 03:33:42 - INFO - Movie 'The Hunchback, Soul of Paris' saved successfully with ID 783
+2026-12-11 03:33:42 - INFO - Movie 'The Hunchback, Soul of Paris' saved to database
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=783, genre_id=3
+2026-12-11 03:33:42 - INFO - Movie 'The Hunger Games' saved successfully with ID 784
+2026-12-11 03:33:42 - INFO - Movie 'The Hunger Games' saved to database
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=784, genre_id=1
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'Sci-Fi'
+2026-12-11 03:33:42 - INFO - Movie 'Holiday Ever After: A Disney World Wish Come True' saved successfully with ID 785
+2026-12-11 03:33:42 - INFO - Movie 'Holiday Ever After: A Disney World Wish Come True' saved to database
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=785, genre_id=2
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=785, genre_id=5
+2026-12-11 03:33:42 - INFO - Movie 'Dune' saved successfully with ID 786
+2026-12-11 03:33:42 - INFO - Movie 'Dune' saved to database
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=786, genre_id=1
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=786, genre_id=3
+2026-12-11 03:33:42 - INFO - Movie 'Violent Night' saved successfully with ID 787
+2026-12-11 03:33:42 - INFO - Movie 'Violent Night' saved to database
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=787, genre_id=1
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:42 - INFO - Movie-genre relation saved successfully: movie_id=787, genre_id=2
+2026-12-11 03:33:42 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:33:42 - INFO - Movie 'The Muppet Show' saved successfully with ID 788
+2026-12-11 03:33:42 - INFO - Movie 'The Muppet Show' saved to database
+2026-12-11 03:33:42 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=788, genre_id=2
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Music'
+2026-12-11 03:33:43 - INFO - Movie 'La bola negra' saved successfully with ID 789
+2026-12-11 03:33:43 - INFO - Movie 'La bola negra' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=789, genre_id=3
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'History'
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Musical'
+2026-12-11 03:33:43 - INFO - Movie 'Heart of the Beast' saved successfully with ID 790
+2026-12-11 03:33:43 - INFO - Movie 'Heart of the Beast' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=790, genre_id=1
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=790, genre_id=3
+2026-12-11 03:33:43 - INFO - Movie 'Obsession' saved successfully with ID 791
+2026-12-11 03:33:43 - INFO - Movie 'Obsession' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Horror'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=791, genre_id=4
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:33:43 - INFO - Movie 'National Lampoon's Christmas Vacation' saved successfully with ID 792
+2026-12-11 03:33:43 - INFO - Movie 'National Lampoon's Christmas Vacation' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=792, genre_id=2
+2026-12-11 03:33:43 - INFO - Movie 'Steps' saved successfully with ID 793
+2026-12-11 03:33:43 - INFO - Movie 'Steps' saved to database
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Animation'
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=793, genre_id=2
+2026-12-11 03:33:43 - INFO - Movie 'Love Actually' saved successfully with ID 794
+2026-12-11 03:33:43 - INFO - Movie 'Love Actually' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=794, genre_id=2
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=794, genre_id=3
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=794, genre_id=5
+2026-12-11 03:33:43 - INFO - Movie 'Project Hail Mary' saved successfully with ID 795
+2026-12-11 03:33:43 - INFO - Movie 'Project Hail Mary' saved to database
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=795, genre_id=2
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Sci-Fi'
+2026-12-11 03:33:43 - INFO - Movie 'Wicker' saved successfully with ID 796
+2026-12-11 03:33:43 - INFO - Movie 'Wicker' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=796, genre_id=2
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=796, genre_id=3
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Fantasy'
+2026-12-11 03:33:43 - INFO - Movie 'Breeder' saved successfully with ID 797
+2026-12-11 03:33:43 - INFO - Movie 'Breeder' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Horror'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=797, genre_id=4
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:33:43 - INFO - Movie 'Resident Evil' saved successfully with ID 798
+2026-12-11 03:33:43 - INFO - Movie 'Resident Evil' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=798, genre_id=1
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Horror'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=798, genre_id=4
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Sci-Fi'
+2026-12-11 03:33:43 - INFO - Movie 'The Hunger Games: The Ballad of Songbirds & Snakes' saved successfully with ID 799
+2026-12-11 03:33:43 - INFO - Movie 'The Hunger Games: The Ballad of Songbirds & Snakes' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=799, genre_id=1
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Sci-Fi'
+2026-12-11 03:33:43 - INFO - Movie 'The End of Oak Street' saved successfully with ID 800
+2026-12-11 03:33:43 - INFO - Movie 'The End of Oak Street' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=800, genre_id=1
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Mystery'
+2026-12-11 03:33:43 - INFO - Movie 'The Invite' saved successfully with ID 801
+2026-12-11 03:33:43 - INFO - Movie 'The Invite' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=801, genre_id=2
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=801, genre_id=3
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=801, genre_id=5
+2026-12-11 03:33:43 - INFO - Movie 'Elf' saved successfully with ID 802
+2026-12-11 03:33:43 - INFO - Movie 'Elf' saved to database
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=802, genre_id=2
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:33:43 - INFO - Movie 'The Holiday' saved successfully with ID 803
+2026-12-11 03:33:43 - INFO - Movie 'The Holiday' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=803, genre_id=2
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=803, genre_id=5
+2026-12-11 03:33:43 - INFO - Movie 'Way of the Warrior Kid' saved successfully with ID 804
+2026-12-11 03:33:43 - INFO - Movie 'Way of the Warrior Kid' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=804, genre_id=1
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=804, genre_id=2
+2026-12-11 03:33:43 - INFO - Movie 'Pride & Prejudice' saved successfully with ID 805
+2026-12-11 03:33:43 - INFO - Movie 'Pride & Prejudice' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=805, genre_id=3
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=805, genre_id=5
+2026-12-11 03:33:43 - INFO - Movie 'Dune: Part Two' saved successfully with ID 806
+2026-12-11 03:33:43 - INFO - Movie 'Dune: Part Two' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=806, genre_id=1
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=806, genre_id=3
+2026-12-11 03:33:43 - INFO - Movie 'Primetime' saved successfully with ID 807
+2026-12-11 03:33:43 - INFO - Movie 'Primetime' saved to database
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Biography'
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=807, genre_id=3
+2026-12-11 03:33:43 - INFO - Movie 'A Dog's Perfect Christmas' saved successfully with ID 808
+2026-12-11 03:33:43 - INFO - Movie 'A Dog's Perfect Christmas' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=808, genre_id=3
+2026-12-11 03:33:43 - INFO - Movie 'Wildwood' saved successfully with ID 809
+2026-12-11 03:33:43 - INFO - Movie 'Wildwood' saved to database
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Animation'
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Fantasy'
+2026-12-11 03:33:43 - INFO - Movie 'How the Grinch Stole Christmas' saved successfully with ID 810
+2026-12-11 03:33:43 - INFO - Movie 'How the Grinch Stole Christmas' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=810, genre_id=2
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Fantasy'
+2026-12-11 03:33:43 - INFO - Movie 'Home Alone 2: Lost in New York' saved successfully with ID 811
+2026-12-11 03:33:43 - INFO - Movie 'Home Alone 2: Lost in New York' saved to database
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=811, genre_id=2
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:33:43 - INFO - Movie 'By Any Means' saved successfully with ID 812
+2026-12-11 03:33:43 - INFO - Movie 'By Any Means' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=812, genre_id=1
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:33:43 - INFO - Movie 'The Grinch' saved successfully with ID 813
+2026-12-11 03:33:43 - INFO - Movie 'The Grinch' saved to database
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Animation'
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=813, genre_id=2
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:33:43 - INFO - Movie 'The Hunger Games: Catching Fire' saved successfully with ID 814
+2026-12-11 03:33:43 - INFO - Movie 'The Hunger Games: Catching Fire' saved to database
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:43 - INFO - Movie-genre relation saved successfully: movie_id=814, genre_id=1
+2026-12-11 03:33:43 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:43 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:33:44 - INFO - Movie-genre relation saved successfully: movie_id=814, genre_id=5
+2026-12-11 03:33:44 - INFO - Movie 'Die Hard' saved successfully with ID 815
+2026-12-11 03:33:44 - INFO - Movie 'Die Hard' saved to database
+2026-12-11 03:33:44 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:44 - INFO - Movie-genre relation saved successfully: movie_id=815, genre_id=1
+2026-12-11 03:33:44 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:33:44 - INFO - Movie 'Sense and Sensibility' saved successfully with ID 816
+2026-12-11 03:33:44 - INFO - Movie 'Sense and Sensibility' saved to database
+2026-12-11 03:33:44 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:44 - INFO - Movie-genre relation saved successfully: movie_id=816, genre_id=3
+2026-12-11 03:33:44 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:33:44 - INFO - Movie-genre relation saved successfully: movie_id=816, genre_id=5
+2026-12-11 03:33:44 - INFO - Movie 'Verity' saved successfully with ID 817
+2026-12-11 03:33:44 - INFO - Movie 'Verity' saved to database
+2026-12-11 03:33:44 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:33:44 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:44 - INFO - Movie-genre relation saved successfully: movie_id=817, genre_id=3
+2026-12-11 03:33:44 - WARNING - Genre ID not found for genre 'Mystery'
+2026-12-11 03:33:44 - INFO - Movie 'Once Upon a Time in... Hollywood' saved successfully with ID 818
+2026-12-11 03:33:44 - INFO - Movie 'Once Upon a Time in... Hollywood' saved to database
+2026-12-11 03:33:44 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:44 - INFO - Movie-genre relation saved successfully: movie_id=818, genre_id=2
+2026-12-11 03:33:44 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:44 - INFO - Movie-genre relation saved successfully: movie_id=818, genre_id=3
+2026-12-11 03:33:44 - INFO - Movie 'Red One' saved successfully with ID 819
+2026-12-11 03:33:44 - INFO - Movie 'Red One' saved to database
+2026-12-11 03:33:44 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:33:44 - INFO - Movie-genre relation saved successfully: movie_id=819, genre_id=1
+2026-12-11 03:33:44 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:33:44 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:44 - INFO - Movie-genre relation saved successfully: movie_id=819, genre_id=2
+2026-12-11 03:33:44 - INFO - Movie 'The Social Reckoning' saved successfully with ID 820
+2026-12-11 03:33:44 - INFO - Movie 'The Social Reckoning' saved to database
+2026-12-11 03:33:44 - WARNING - Genre ID not found for genre 'Biography'
+2026-12-11 03:33:44 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:44 - INFO - Movie-genre relation saved successfully: movie_id=820, genre_id=3
+2026-12-11 03:33:44 - INFO - Movie 'Pressure' saved successfully with ID 821
+2026-12-11 03:33:44 - INFO - Movie 'Pressure' saved to database
+2026-12-11 03:33:44 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:44 - INFO - Movie-genre relation saved successfully: movie_id=821, genre_id=3
+2026-12-11 03:33:44 - WARNING - Genre ID not found for genre 'History'
+2026-12-11 03:33:44 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:33:44 - INFO - Movie 'The Muppet Christmas Carol' saved successfully with ID 822
+2026-12-11 03:33:44 - INFO - Movie 'The Muppet Christmas Carol' saved to database
+2026-12-11 03:33:44 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:33:44 - INFO - Movie-genre relation saved successfully: movie_id=822, genre_id=2
+2026-12-11 03:33:44 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:44 - INFO - Movie-genre relation saved successfully: movie_id=822, genre_id=3
+2026-12-11 03:33:44 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:33:44 - INFO - Movie 'The Shawshank Redemption' saved successfully with ID 823
+2026-12-11 03:33:44 - INFO - Movie 'The Shawshank Redemption' saved to database
+2026-12-11 03:33:44 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:33:44 - INFO - Movie-genre relation saved successfully: movie_id=823, genre_id=3
+2026-12-11 03:33:44 - INFO - Displaying popular movie 'You Can See Everything' to user 1404375483
+2026-12-11 03:33:47 - INFO - Movie ID retrieved successfully for movie 'You Can See Everything'
+2026-12-11 03:33:47 - INFO - Favorite added successfully: user_id=1404375483, movie_id=1
+2026-12-11 03:33:47 - INFO - User 1404375483 added 'You Can See Everything' to favorites
+2026-12-11 03:33:51 - INFO - User 1404375483 requested details for movie: You Can See Everything
+2026-12-11 03:33:52 - INFO - User 1404375483 returned to popular movie: You Can See Everything
+2026-12-11 03:33:57 - INFO - User 1404375483 returned to main menu
+2026-12-11 03:33:58 - INFO - User 1404375483 opened favorites menu
+2026-12-11 03:33:59 - INFO - User 1404375483 opened favorites menu
+2026-12-11 03:33:59 - INFO - Retrieved 1 favorite movies for user_id=1404375483
+2026-12-11 03:33:59 - INFO - Displaying 1 favorite movies to user 1404375483
+2026-12-11 03:34:00 - INFO - User 1404375483 returned to main menu
+2026-12-11 03:34:17 - INFO - User 1404375483 requested movies menu
+2026-12-11 03:34:17 - INFO - Subscription data retrieved successfully for user_id=1404375483
+2026-12-11 03:34:17 - INFO - User 1404375483 accessed movies menu with active subscription
+2026-12-11 03:34:18 - INFO - User 1404375483 opened latest movies
+2026-12-11 03:34:19 - INFO - Latest movies API response received for user 1404375483
+2026-12-11 03:34:19 - INFO - Movie 'The Gallerist' saved successfully with ID 824
+2026-12-11 03:34:19 - INFO - Latest movie 'The Gallerist' saved to database
+2026-12-11 03:34:19 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:34:19 - INFO - Movie 'Violent Night 2' saved successfully with ID 825
+2026-12-11 03:34:19 - INFO - Latest movie 'Violent Night 2' saved to database
+2026-12-11 03:34:19 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:19 - INFO - Movie-genre relation saved successfully: movie_id=825, genre_id=1
+2026-12-11 03:34:19 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:19 - INFO - Movie-genre relation saved successfully: movie_id=825, genre_id=2
+2026-12-11 03:34:19 - INFO - Movie 'The Man with the Bag' saved successfully with ID 826
+2026-12-11 03:34:19 - INFO - Latest movie 'The Man with the Bag' saved to database
+2026-12-11 03:34:19 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:19 - INFO - Movie-genre relation saved successfully: movie_id=826, genre_id=1
+2026-12-11 03:34:19 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:19 - INFO - Movie-genre relation saved successfully: movie_id=826, genre_id=2
+2026-12-11 03:34:19 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:34:19 - INFO - Movie 'Behemoth!' saved successfully with ID 827
+2026-12-11 03:34:19 - INFO - Latest movie 'Behemoth!' saved to database
+2026-12-11 03:34:19 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:19 - INFO - Movie-genre relation saved successfully: movie_id=827, genre_id=3
+2026-12-11 03:34:19 - WARNING - Genre ID not found for genre 'Music'
+2026-12-11 03:34:19 - INFO - Movie 'In a Holidaze' saved successfully with ID 828
+2026-12-11 03:34:19 - INFO - Latest movie 'In a Holidaze' saved to database
+2026-12-11 03:34:19 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:19 - INFO - Movie-genre relation saved successfully: movie_id=828, genre_id=2
+2026-12-11 03:34:19 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:19 - INFO - Movie-genre relation saved successfully: movie_id=828, genre_id=5
+2026-12-11 03:34:19 - INFO - Movie 'Holiday Ever After: A Disney World Wish Come True' saved successfully with ID 829
+2026-12-11 03:34:19 - INFO - Latest movie 'Holiday Ever After: A Disney World Wish Come True' saved to database
+2026-12-11 03:34:19 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:19 - INFO - Movie-genre relation saved successfully: movie_id=829, genre_id=2
+2026-12-11 03:34:19 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:34:19 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:19 - INFO - Movie-genre relation saved successfully: movie_id=829, genre_id=5
+2026-12-11 03:34:19 - INFO - Movie 'The Hunchback, Soul of Paris' saved successfully with ID 830
+2026-12-11 03:34:19 - INFO - Latest movie 'The Hunchback, Soul of Paris' saved to database
+2026-12-11 03:34:19 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:19 - INFO - Movie-genre relation saved successfully: movie_id=830, genre_id=3
+2026-12-11 03:34:19 - INFO - Movie 'The Further Mis-Adventures of Cliff Booth' saved successfully with ID 831
+2026-12-11 03:34:19 - INFO - Latest movie 'The Further Mis-Adventures of Cliff Booth' saved to database
+2026-12-11 03:34:19 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:19 - INFO - Movie-genre relation saved successfully: movie_id=831, genre_id=1
+2026-12-11 03:34:19 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:19 - INFO - Movie-genre relation saved successfully: movie_id=831, genre_id=2
+2026-12-11 03:34:19 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:34:20 - INFO - Movie 'Hexed' saved successfully with ID 832
+2026-12-11 03:34:20 - INFO - Latest movie 'Hexed' saved to database
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Animation'
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=832, genre_id=2
+2026-12-11 03:34:20 - INFO - Movie 'Way of the Warrior Kid' saved successfully with ID 833
+2026-12-11 03:34:20 - INFO - Latest movie 'Way of the Warrior Kid' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=833, genre_id=1
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=833, genre_id=2
+2026-12-11 03:34:20 - INFO - Movie 'Focker-In-Law' saved successfully with ID 834
+2026-12-11 03:34:20 - INFO - Latest movie 'Focker-In-Law' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=834, genre_id=2
+2026-12-11 03:34:20 - INFO - Movie 'Steps' saved successfully with ID 835
+2026-12-11 03:34:20 - INFO - Latest movie 'Steps' saved to database
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Animation'
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=835, genre_id=2
+2026-12-11 03:34:20 - INFO - Movie 'Elsinore' saved successfully with ID 836
+2026-12-11 03:34:20 - INFO - Latest movie 'Elsinore' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=836, genre_id=3
+2026-12-11 03:34:20 - INFO - Movie 'Ruff and Tuff Kanya' saved successfully with ID 837
+2026-12-11 03:34:20 - INFO - Latest movie 'Ruff and Tuff Kanya' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=837, genre_id=2
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=837, genre_id=3
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=837, genre_id=5
+2026-12-11 03:34:20 - INFO - Movie 'Josephine' saved successfully with ID 838
+2026-12-11 03:34:20 - INFO - Latest movie 'Josephine' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=838, genre_id=3
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:34:20 - INFO - Movie 'Madden' saved successfully with ID 839
+2026-12-11 03:34:20 - INFO - Latest movie 'Madden' saved to database
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Biography'
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=839, genre_id=2
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=839, genre_id=3
+2026-12-11 03:34:20 - INFO - Movie 'The Hunger Games: Sunrise on the Reaping' saved successfully with ID 840
+2026-12-11 03:34:20 - INFO - Latest movie 'The Hunger Games: Sunrise on the Reaping' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=840, genre_id=1
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Fantasy'
+2026-12-11 03:34:20 - INFO - Movie 'The Bodyguard' saved successfully with ID 841
+2026-12-11 03:34:20 - INFO - Latest movie 'The Bodyguard' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=841, genre_id=2
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=841, genre_id=3
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=841, genre_id=5
+2026-12-11 03:34:20 - INFO - Movie 'Zeta' saved successfully with ID 842
+2026-12-11 03:34:20 - INFO - Latest movie 'Zeta' saved to database
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:34:20 - INFO - Movie 'Paper Tiger' saved successfully with ID 843
+2026-12-11 03:34:20 - INFO - Latest movie 'Paper Tiger' saved to database
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=843, genre_id=3
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:34:20 - INFO - Movie 'Heartland' saved successfully with ID 844
+2026-12-11 03:34:20 - INFO - Latest movie 'Heartland' saved to database
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Mystery'
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:34:20 - INFO - Movie 'Allen' saved successfully with ID 845
+2026-12-11 03:34:20 - INFO - Latest movie 'Allen' saved to database
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=845, genre_id=3
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:34:20 - INFO - Movie 'Bara till jul' saved successfully with ID 846
+2026-12-11 03:34:20 - INFO - Latest movie 'Bara till jul' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=846, genre_id=2
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=846, genre_id=5
+2026-12-11 03:34:20 - INFO - Movie 'Ebenezer: A Christmas Carol' saved successfully with ID 847
+2026-12-11 03:34:20 - INFO - Latest movie 'Ebenezer: A Christmas Carol' saved to database
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Fantasy'
+2026-12-11 03:34:20 - INFO - Movie 'Clashing Through the Snow' saved successfully with ID 848
+2026-12-11 03:34:20 - INFO - Latest movie 'Clashing Through the Snow' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=848, genre_id=2
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=848, genre_id=5
+2026-12-11 03:34:20 - INFO - Movie 'Never Surrender' saved successfully with ID 849
+2026-12-11 03:34:20 - INFO - Latest movie 'Never Surrender' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=849, genre_id=1
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=849, genre_id=3
+2026-12-11 03:34:20 - INFO - Movie 'Confession' saved successfully with ID 850
+2026-12-11 03:34:20 - INFO - Latest movie 'Confession' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=850, genre_id=3
+2026-12-11 03:34:20 - INFO - Movie 'How to Rob a Bank' saved successfully with ID 851
+2026-12-11 03:34:20 - INFO - Latest movie 'How to Rob a Bank' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=851, genre_id=1
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:34:20 - INFO - Movie 'Being Heumann' saved successfully with ID 852
+2026-12-11 03:34:20 - INFO - Latest movie 'Being Heumann' saved to database
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Biography'
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=852, genre_id=3
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'History'
+2026-12-11 03:34:20 - INFO - Movie 'I Play Rocky' saved successfully with ID 853
+2026-12-11 03:34:20 - INFO - Latest movie 'I Play Rocky' saved to database
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Biography'
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=853, genre_id=3
+2026-12-11 03:34:20 - INFO - Movie 'Drummer Boy' saved successfully with ID 854
+2026-12-11 03:34:20 - INFO - Latest movie 'Drummer Boy' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=854, genre_id=1
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Musical'
+2026-12-11 03:34:20 - INFO - Movie 'Archangel' saved successfully with ID 855
+2026-12-11 03:34:20 - INFO - Latest movie 'Archangel' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=855, genre_id=1
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=855, genre_id=3
+2026-12-11 03:34:20 - INFO - Movie 'A Dog's Perfect Christmas' saved successfully with ID 856
+2026-12-11 03:34:20 - INFO - Latest movie 'A Dog's Perfect Christmas' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=856, genre_id=3
+2026-12-11 03:34:20 - INFO - Movie 'Club Kid' saved successfully with ID 857
+2026-12-11 03:34:20 - INFO - Latest movie 'Club Kid' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=857, genre_id=2
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=857, genre_id=3
+2026-12-11 03:34:20 - INFO - Movie 'Godzilla Minus Zero' saved successfully with ID 858
+2026-12-11 03:34:20 - INFO - Latest movie 'Godzilla Minus Zero' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=858, genre_id=1
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=858, genre_id=3
+2026-12-11 03:34:20 - INFO - Movie 'The Cat in the Hat' saved successfully with ID 859
+2026-12-11 03:34:20 - INFO - Latest movie 'The Cat in the Hat' saved to database
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Animation'
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=859, genre_id=2
+2026-12-11 03:34:20 - INFO - Movie 'A Story of Derry' saved successfully with ID 860
+2026-12-11 03:34:20 - INFO - Latest movie 'A Story of Derry' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=860, genre_id=3
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Horror'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=860, genre_id=4
+2026-12-11 03:34:20 - WARNING - Genre ID not found for genre 'Mystery'
+2026-12-11 03:34:20 - INFO - Movie 'Wild Horse Nine' saved successfully with ID 861
+2026-12-11 03:34:20 - INFO - Latest movie 'Wild Horse Nine' saved to database
+2026-12-11 03:34:20 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:20 - INFO - Movie-genre relation saved successfully: movie_id=861, genre_id=2
+2026-12-11 03:34:21 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:34:21 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:21 - INFO - Movie-genre relation saved successfully: movie_id=861, genre_id=3
+2026-12-11 03:34:21 - INFO - Movie 'Cruzados' saved successfully with ID 862
+2026-12-11 03:34:21 - INFO - Latest movie 'Cruzados' saved to database
+2026-12-11 03:34:21 - INFO - Movie 'The Mongoose' saved successfully with ID 863
+2026-12-11 03:34:21 - INFO - Latest movie 'The Mongoose' saved to database
+2026-12-11 03:34:21 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:21 - INFO - Movie-genre relation saved successfully: movie_id=863, genre_id=1
+2026-12-11 03:34:21 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:34:21 - INFO - Movie 'The Mosquito Bowl' saved successfully with ID 864
+2026-12-11 03:34:21 - INFO - Latest movie 'The Mosquito Bowl' saved to database
+2026-12-11 03:34:21 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:21 - INFO - Movie-genre relation saved successfully: movie_id=864, genre_id=3
+2026-12-11 03:34:21 - WARNING - Genre ID not found for genre 'History'
+2026-12-11 03:34:21 - WARNING - Genre ID not found for genre 'War'
+2026-12-11 03:34:21 - INFO - Movie 'Breeder' saved successfully with ID 865
+2026-12-11 03:34:21 - INFO - Latest movie 'Breeder' saved to database
+2026-12-11 03:34:21 - INFO - Genre ID retrieved successfully for genre 'Horror'
+2026-12-11 03:34:21 - INFO - Movie-genre relation saved successfully: movie_id=865, genre_id=4
+2026-12-11 03:34:21 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:34:21 - INFO - Movie 'Drive - The Pretenders' saved successfully with ID 866
+2026-12-11 03:34:21 - INFO - Latest movie 'Drive - The Pretenders' saved to database
+2026-12-11 03:34:21 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:21 - INFO - Movie-genre relation saved successfully: movie_id=866, genre_id=3
+2026-12-11 03:34:21 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:21 - INFO - Movie-genre relation saved successfully: movie_id=866, genre_id=5
+2026-12-11 03:34:21 - INFO - Movie 'A Talent for Murder' saved successfully with ID 867
+2026-12-11 03:34:21 - INFO - Latest movie 'A Talent for Murder' saved to database
+2026-12-11 03:34:21 - WARNING - Genre ID not found for genre 'Biography'
+2026-12-11 03:34:21 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:34:21 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:21 - INFO - Movie-genre relation saved successfully: movie_id=867, genre_id=3
+2026-12-11 03:34:21 - INFO - Movie 'Ghosts: The Possession of Button House' saved successfully with ID 868
+2026-12-11 03:34:21 - INFO - Latest movie 'Ghosts: The Possession of Button House' saved to database
+2026-12-11 03:34:21 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:21 - INFO - Movie-genre relation saved successfully: movie_id=868, genre_id=2
+2026-12-11 03:34:21 - WARNING - Genre ID not found for genre 'Fantasy'
+2026-12-11 03:34:21 - INFO - Movie 'Magazine' saved successfully with ID 869
+2026-12-11 03:34:21 - INFO - Latest movie 'Magazine' saved to database
+2026-12-11 03:34:21 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:21 - INFO - Movie-genre relation saved successfully: movie_id=869, genre_id=3
+2026-12-11 03:34:21 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:21 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:34:21 - INFO - Movie 'Surviving Hurricane Otis' saved successfully with ID 870
+2026-12-11 03:34:21 - INFO - Latest movie 'Surviving Hurricane Otis' saved to database
+2026-12-11 03:34:21 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:21 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:21 - INFO - Movie-genre relation saved successfully: movie_id=870, genre_id=3
+2026-12-11 03:34:21 - INFO - Movie 'Wildwood' saved successfully with ID 871
+2026-12-11 03:34:21 - INFO - Latest movie 'Wildwood' saved to database
+2026-12-11 03:34:21 - WARNING - Genre ID not found for genre 'Animation'
+2026-12-11 03:34:21 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:21 - WARNING - Genre ID not found for genre 'Fantasy'
+2026-12-11 03:34:21 - INFO - Movie 'Ali G: Who Iz I?' saved successfully with ID 872
+2026-12-11 03:34:21 - INFO - Latest movie 'Ali G: Who Iz I?' saved to database
+2026-12-11 03:34:21 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:21 - INFO - Movie-genre relation saved successfully: movie_id=872, genre_id=2
+2026-12-11 03:34:21 - INFO - Movie 'Klara and the Sun' saved successfully with ID 873
+2026-12-11 03:34:21 - INFO - Latest movie 'Klara and the Sun' saved to database
+2026-12-11 03:34:21 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:21 - INFO - Movie-genre relation saved successfully: movie_id=873, genre_id=3
+2026-12-11 03:34:21 - WARNING - Genre ID not found for genre 'Sci-Fi'
+2026-12-11 03:34:22 - INFO - Movie ID retrieved successfully for movie 'The Gallerist'
+2026-12-11 03:34:22 - INFO - Favorite added successfully: user_id=1404375483, movie_id=155
+2026-12-11 03:34:22 - INFO - User 1404375483 added 'The Gallerist' to favorites
+2026-12-11 03:34:26 - INFO - User 1404375483 tried to add an already favorited movie: The Gallerist
+2026-12-11 03:34:27 - INFO - User 1404375483 returned to main menu
+2026-12-11 03:34:29 - INFO - User 1404375483 requested movies menu
+2026-12-11 03:34:29 - INFO - Subscription data retrieved successfully for user_id=1404375483
+2026-12-11 03:34:29 - INFO - User 1404375483 accessed movies menu with active subscription
+2026-12-11 03:34:29 - INFO - User 1404375483 opened movie genres menu
+2026-12-11 03:34:29 - INFO - Retrieved 5 genres from database
+2026-12-11 03:34:31 - INFO - User 1404375483 selected movie genre: Comedy
+2026-12-11 03:34:32 - INFO - Genre movies API response received for user 1404375483
+2026-12-11 03:34:32 - INFO - Movie 'You Can See Everything' saved successfully with ID 874
+2026-12-11 03:34:32 - INFO - Genre movie 'You Can See Everything' saved to database
+2026-12-11 03:34:32 - WARNING - Genre ID not found for genre 'Documentary'
+2026-12-11 03:34:32 - WARNING - Genre ID not found for genre 'Biography'
+2026-12-11 03:34:32 - INFO - Movie 'The Bodyguard' saved successfully with ID 875
+2026-12-11 03:34:32 - INFO - Genre movie 'The Bodyguard' saved to database
+2026-12-11 03:34:32 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:32 - INFO - Movie-genre relation saved successfully: movie_id=875, genre_id=2
+2026-12-11 03:34:32 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:32 - INFO - Movie-genre relation saved successfully: movie_id=875, genre_id=3
+2026-12-11 03:34:32 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:32 - INFO - Movie-genre relation saved successfully: movie_id=875, genre_id=5
+2026-12-11 03:34:32 - INFO - Movie 'Home Alone' saved successfully with ID 876
+2026-12-11 03:34:32 - INFO - Genre movie 'Home Alone' saved to database
+2026-12-11 03:34:32 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:32 - INFO - Movie-genre relation saved successfully: movie_id=876, genre_id=2
+2026-12-11 03:34:32 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:34:32 - INFO - Movie 'Holiday Ever After: A Disney World Wish Come True' saved successfully with ID 877
+2026-12-11 03:34:32 - INFO - Genre movie 'Holiday Ever After: A Disney World Wish Come True' saved to database
+2026-12-11 03:34:32 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:32 - INFO - Movie-genre relation saved successfully: movie_id=877, genre_id=2
+2026-12-11 03:34:32 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=877, genre_id=5
+2026-12-11 03:34:33 - INFO - Movie 'Violent Night' saved successfully with ID 878
+2026-12-11 03:34:33 - INFO - Genre movie 'Violent Night' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=878, genre_id=1
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=878, genre_id=2
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:34:33 - INFO - Movie 'The Muppet Show' saved successfully with ID 879
+2026-12-11 03:34:33 - INFO - Genre movie 'The Muppet Show' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=879, genre_id=2
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Music'
+2026-12-11 03:34:33 - INFO - Movie 'National Lampoon's Christmas Vacation' saved successfully with ID 880
+2026-12-11 03:34:33 - INFO - Genre movie 'National Lampoon's Christmas Vacation' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=880, genre_id=2
+2026-12-11 03:34:33 - INFO - Movie 'Steps' saved successfully with ID 881
+2026-12-11 03:34:33 - INFO - Genre movie 'Steps' saved to database
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Animation'
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=881, genre_id=2
+2026-12-11 03:34:33 - INFO - Movie 'Love Actually' saved successfully with ID 882
+2026-12-11 03:34:33 - INFO - Genre movie 'Love Actually' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=882, genre_id=2
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=882, genre_id=3
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=882, genre_id=5
+2026-12-11 03:34:33 - INFO - Movie 'Project Hail Mary' saved successfully with ID 883
+2026-12-11 03:34:33 - INFO - Genre movie 'Project Hail Mary' saved to database
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=883, genre_id=2
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Sci-Fi'
+2026-12-11 03:34:33 - INFO - Movie 'Wicker' saved successfully with ID 884
+2026-12-11 03:34:33 - INFO - Genre movie 'Wicker' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=884, genre_id=2
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=884, genre_id=3
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Fantasy'
+2026-12-11 03:34:33 - INFO - Movie 'The Invite' saved successfully with ID 885
+2026-12-11 03:34:33 - INFO - Genre movie 'The Invite' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=885, genre_id=2
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=885, genre_id=3
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=885, genre_id=5
+2026-12-11 03:34:33 - INFO - Movie 'Elf' saved successfully with ID 886
+2026-12-11 03:34:33 - INFO - Genre movie 'Elf' saved to database
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=886, genre_id=2
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:34:33 - INFO - Movie 'The Holiday' saved successfully with ID 887
+2026-12-11 03:34:33 - INFO - Genre movie 'The Holiday' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=887, genre_id=2
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=887, genre_id=5
+2026-12-11 03:34:33 - INFO - Movie 'Way of the Warrior Kid' saved successfully with ID 888
+2026-12-11 03:34:33 - INFO - Genre movie 'Way of the Warrior Kid' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=888, genre_id=1
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=888, genre_id=2
+2026-12-11 03:34:33 - INFO - Movie 'Primetime' saved successfully with ID 889
+2026-12-11 03:34:33 - INFO - Genre movie 'Primetime' saved to database
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Biography'
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=889, genre_id=3
+2026-12-11 03:34:33 - INFO - Movie 'A Dog's Perfect Christmas' saved successfully with ID 890
+2026-12-11 03:34:33 - INFO - Genre movie 'A Dog's Perfect Christmas' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=890, genre_id=3
+2026-12-11 03:34:33 - INFO - Movie 'How the Grinch Stole Christmas' saved successfully with ID 891
+2026-12-11 03:34:33 - INFO - Genre movie 'How the Grinch Stole Christmas' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=891, genre_id=2
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Fantasy'
+2026-12-11 03:34:33 - INFO - Movie 'Home Alone 2: Lost in New York' saved successfully with ID 892
+2026-12-11 03:34:33 - INFO - Genre movie 'Home Alone 2: Lost in New York' saved to database
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=892, genre_id=2
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:34:33 - INFO - Movie 'The Grinch' saved successfully with ID 893
+2026-12-11 03:34:33 - INFO - Genre movie 'The Grinch' saved to database
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Animation'
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=893, genre_id=2
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:34:33 - INFO - Movie 'Once Upon a Time in... Hollywood' saved successfully with ID 894
+2026-12-11 03:34:33 - INFO - Genre movie 'Once Upon a Time in... Hollywood' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=894, genre_id=2
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=894, genre_id=3
+2026-12-11 03:34:33 - INFO - Movie 'Red One' saved successfully with ID 895
+2026-12-11 03:34:33 - INFO - Genre movie 'Red One' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=895, genre_id=1
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=895, genre_id=2
+2026-12-11 03:34:33 - INFO - Movie 'The Muppet Christmas Carol' saved successfully with ID 896
+2026-12-11 03:34:33 - INFO - Genre movie 'The Muppet Christmas Carol' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=896, genre_id=2
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=896, genre_id=3
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:34:33 - INFO - Movie 'Runner' saved successfully with ID 897
+2026-12-11 03:34:33 - INFO - Genre movie 'Runner' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=897, genre_id=1
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=897, genre_id=2
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:34:33 - INFO - Movie 'The Santa Clause' saved successfully with ID 898
+2026-12-11 03:34:33 - INFO - Genre movie 'The Santa Clause' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=898, genre_id=2
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=898, genre_id=3
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:34:33 - INFO - Movie 'Tony' saved successfully with ID 899
+2026-12-11 03:34:33 - INFO - Genre movie 'Tony' saved to database
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Biography'
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=899, genre_id=2
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=899, genre_id=3
+2026-12-11 03:34:33 - INFO - Movie 'The Drama' saved successfully with ID 900
+2026-12-11 03:34:33 - INFO - Genre movie 'The Drama' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=900, genre_id=2
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=900, genre_id=3
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=900, genre_id=5
+2026-12-11 03:34:33 - INFO - Movie 'Buddy' saved successfully with ID 901
+2026-12-11 03:34:33 - INFO - Genre movie 'Buddy' saved to database
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Fantasy'
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Horror'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=901, genre_id=4
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:34:33 - INFO - Movie 'Klaus' saved successfully with ID 902
+2026-12-11 03:34:33 - INFO - Genre movie 'Klaus' saved to database
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Animation'
+2026-12-11 03:34:33 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=902, genre_id=2
+2026-12-11 03:34:33 - INFO - Movie 'One Night Only' saved successfully with ID 903
+2026-12-11 03:34:33 - INFO - Genre movie 'One Night Only' saved to database
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=903, genre_id=2
+2026-12-11 03:34:33 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:33 - INFO - Movie-genre relation saved successfully: movie_id=903, genre_id=5
+2026-12-11 03:34:34 - INFO - Movie 'The Holdovers' saved successfully with ID 904
+2026-12-11 03:34:34 - INFO - Genre movie 'The Holdovers' saved to database
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=904, genre_id=2
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=904, genre_id=3
+2026-12-11 03:34:34 - INFO - Movie 'Wake Up Dead Man' saved successfully with ID 905
+2026-12-11 03:34:34 - INFO - Genre movie 'Wake Up Dead Man' saved to database
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=905, genre_id=2
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=905, genre_id=3
+2026-12-11 03:34:34 - INFO - Movie 'One Battle After Another' saved successfully with ID 906
+2026-12-11 03:34:34 - INFO - Genre movie 'One Battle After Another' saved to database
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:34:34 - INFO - Movie 'Coyote vs. Acme' saved successfully with ID 907
+2026-12-11 03:34:34 - INFO - Genre movie 'Coyote vs. Acme' saved to database
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Animation'
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=907, genre_id=2
+2026-12-11 03:34:34 - INFO - Movie 'Gremlins' saved successfully with ID 908
+2026-12-11 03:34:34 - INFO - Genre movie 'Gremlins' saved to database
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Fantasy'
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Horror'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=908, genre_id=4
+2026-12-11 03:34:34 - INFO - Movie 'Deadpool & Wolverine' saved successfully with ID 909
+2026-12-11 03:34:34 - INFO - Genre movie 'Deadpool & Wolverine' saved to database
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=909, genre_id=1
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=909, genre_id=2
+2026-12-11 03:34:34 - INFO - Movie 'Pulp Fiction' saved successfully with ID 910
+2026-12-11 03:34:34 - INFO - Genre movie 'Pulp Fiction' saved to database
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=910, genre_id=3
+2026-12-11 03:34:34 - INFO - Movie 'A Christmas Story' saved successfully with ID 911
+2026-12-11 03:34:34 - INFO - Genre movie 'A Christmas Story' saved to database
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=911, genre_id=2
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:34:34 - INFO - Movie 'Mayday' saved successfully with ID 912
+2026-12-11 03:34:34 - INFO - Genre movie 'Mayday' saved to database
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=912, genre_id=1
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=912, genre_id=2
+2026-12-11 03:34:34 - INFO - Movie 'Ghosts: The Possession of Button House' saved successfully with ID 913
+2026-12-11 03:34:34 - INFO - Genre movie 'Ghosts: The Possession of Button House' saved to database
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=913, genre_id=2
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Fantasy'
+2026-12-11 03:34:34 - INFO - Movie 'How to Rob a Bank' saved successfully with ID 914
+2026-12-11 03:34:34 - INFO - Genre movie 'How to Rob a Bank' saved to database
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=914, genre_id=1
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Crime'
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:34:34 - INFO - Movie 'Forgotten Island' saved successfully with ID 915
+2026-12-11 03:34:34 - INFO - Genre movie 'Forgotten Island' saved to database
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Animation'
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=915, genre_id=1
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:34 - INFO - Movie 'The Sheep Detectives' saved successfully with ID 916
+2026-12-11 03:34:34 - INFO - Genre movie 'The Sheep Detectives' saved to database
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=916, genre_id=2
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Family'
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Mystery'
+2026-12-11 03:34:34 - INFO - Movie 'Teenage Sex and Death at Camp Miasma' saved successfully with ID 917
+2026-12-11 03:34:34 - INFO - Genre movie 'Teenage Sex and Death at Camp Miasma' saved to database
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=917, genre_id=2
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Horror'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=917, genre_id=4
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=917, genre_id=5
+2026-12-11 03:34:34 - INFO - Movie 'Good Luck, Have Fun, Don't Die' saved successfully with ID 918
+2026-12-11 03:34:34 - INFO - Genre movie 'Good Luck, Have Fun, Don't Die' saved to database
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Action'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=918, genre_id=1
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=918, genre_id=2
+2026-12-11 03:34:34 - INFO - Movie 'Send Help' saved successfully with ID 919
+2026-12-11 03:34:34 - INFO - Genre movie 'Send Help' saved to database
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Horror'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=919, genre_id=4
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Thriller'
+2026-12-11 03:34:34 - INFO - Movie 'White Christmas' saved successfully with ID 920
+2026-12-11 03:34:34 - INFO - Genre movie 'White Christmas' saved to database
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=920, genre_id=2
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Musical'
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=920, genre_id=5
+2026-12-11 03:34:34 - INFO - Movie 'Meet the Parents' saved successfully with ID 921
+2026-12-11 03:34:34 - INFO - Genre movie 'Meet the Parents' saved to database
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=921, genre_id=2
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=921, genre_id=5
+2026-12-11 03:34:34 - INFO - Movie 'The Family Stone' saved successfully with ID 922
+2026-12-11 03:34:34 - INFO - Genre movie 'The Family Stone' saved to database
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=922, genre_id=2
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=922, genre_id=3
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Romance'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=922, genre_id=5
+2026-12-11 03:34:34 - INFO - Movie 'The Best Christmas Pageant Ever' saved successfully with ID 923
+2026-12-11 03:34:34 - INFO - Genre movie 'The Best Christmas Pageant Ever' saved to database
+2026-12-11 03:34:34 - WARNING - Genre ID not found for genre 'Adventure'
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Comedy'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=923, genre_id=2
+2026-12-11 03:34:34 - INFO - Genre ID retrieved successfully for genre 'Drama'
+2026-12-11 03:34:34 - INFO - Movie-genre relation saved successfully: movie_id=923, genre_id=3
+2026-12-11 03:34:34 - INFO - Displaying genre movie 'You Can See Everything' to user 1404375483
+2026-12-11 03:34:36 - INFO - User 1404375483 moved to next genre movie: The Bodyguard
+2026-12-11 03:34:38 - INFO - Movie ID retrieved successfully for movie 'The Bodyguard'
+2026-12-11 03:34:38 - INFO - Favorite added successfully: user_id=1404375483, movie_id=10
+2026-12-11 03:34:38 - INFO - User 1404375483 added 'The Bodyguard' to favorites
+2026-12-11 03:34:39 - INFO - User 1404375483 started movie search
+2026-12-11 03:34:44 - INFO - User 1404375483 searched for movie: Incep
+2026-12-11 03:34:45 - INFO - Movie search API response received for user 1404375483
+2026-12-11 03:34:45 - INFO - Movie 'Inception' saved successfully with ID 924
+2026-12-11 03:34:45 - INFO - Search result movie 'Inception' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'Ramayana' saved successfully with ID 925
+2026-12-11 03:34:45 - INFO - Search result movie 'Ramayana' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'Batman Begins' saved successfully with ID 926
+2026-12-11 03:34:45 - INFO - Search result movie 'Batman Begins' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'Beginners' saved successfully with ID 927
+2026-12-11 03:34:45 - INFO - Search result movie 'Beginners' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'Warcraft' saved successfully with ID 928
+2026-12-11 03:34:45 - INFO - Search result movie 'Warcraft' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'The King's Man' saved successfully with ID 929
+2026-12-11 03:34:45 - INFO - Search result movie 'The King's Man' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'Baahubali: The Beginning' saved successfully with ID 930
+2026-12-11 03:34:45 - INFO - Search result movie 'Baahubali: The Beginning' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'Tomb Raider' saved successfully with ID 931
+2026-12-11 03:34:45 - INFO - Search result movie 'Tomb Raider' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'The First Purge' saved successfully with ID 932
+2026-12-11 03:34:45 - INFO - Search result movie 'The First Purge' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'Daybreakers' saved successfully with ID 933
+2026-12-11 03:34:45 - INFO - Search result movie 'Daybreakers' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'The Crack: Inception' saved successfully with ID 934
+2026-12-11 03:34:45 - INFO - Search result movie 'The Crack: Inception' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'Need for Speed' saved successfully with ID 935
+2026-12-11 03:34:45 - INFO - Search result movie 'Need for Speed' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'Beautiful Disaster' saved successfully with ID 936
+2026-12-11 03:34:45 - INFO - Search result movie 'Beautiful Disaster' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'The Texas Chainsaw Massacre: The Beginning' saved successfully with ID 937
+2026-12-11 03:34:45 - INFO - Search result movie 'The Texas Chainsaw Massacre: The Beginning' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'Friday the 13th: A New Beginning' saved successfully with ID 938
+2026-12-11 03:34:45 - INFO - Search result movie 'Friday the 13th: A New Beginning' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'Exorcist: The Beginning' saved successfully with ID 939
+2026-12-11 03:34:45 - INFO - Search result movie 'Exorcist: The Beginning' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'Soarele Moldovei.Inceputul' saved successfully with ID 940
+2026-12-11 03:34:45 - INFO - Search result movie 'Soarele Moldovei.Inceputul' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'The Great Debaters' saved successfully with ID 941
+2026-12-11 03:34:45 - INFO - Search result movie 'The Great Debaters' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'An Unfinished Life' saved successfully with ID 942
+2026-12-11 03:34:45 - INFO - Search result movie 'An Unfinished Life' saved to database
+2026-12-11 03:34:45 - INFO - Movie 'Endings, Beginnings' saved successfully with ID 943
+2026-12-11 03:34:45 - INFO - Search result movie 'Endings, Beginnings' saved to database
+2026-12-11 03:34:46 - INFO - Displaying search result 'Inception' to user 1404375483
+2026-12-11 03:34:48 - INFO - Movie ID retrieved successfully for movie 'Inception'
+2026-12-11 03:34:48 - INFO - Favorite added successfully: user_id=1404375483, movie_id=293
+2026-12-11 03:34:48 - INFO - User 1404375483 added 'Inception' to favorites
+2026-12-11 03:34:49 - INFO - User 1404375483 returned to main menu
+2026-12-11 03:34:50 - INFO - User 1404375483 opened favorites menu
+2026-12-11 03:34:51 - INFO - User 1404375483 opened favorites menu
+2026-12-11 03:34:51 - INFO - Retrieved 4 favorite movies for user_id=1404375483
+2026-12-11 03:34:51 - INFO - Displaying 4 favorite movies to user 1404375483
+2026-12-11 03:34:59 - INFO - User 1404375483 returned to main menu
+2026-12-11 03:35:02 - INFO - User 1404375483 opened favorites menu
+2026-12-11 03:35:04 - INFO - User 1404375483 returned to main menu
+2026-12-11 03:35:10 - INFO - User 1404375483 opened favorites menu
+2026-12-11 03:36:47 - INFO - Starting database creation: Filmate_DB
+2026-12-11 03:36:47 - INFO - Database 'Filmate_DB' created successfully
+2026-12-11 03:36:47 - INFO - Database connection closed
+2026-12-11 03:36:47 - INFO - Starting user table creation
+2026-12-11 03:36:47 - INFO - User table created successfully
+2026-12-11 03:36:47 - INFO - User table connection closed
+2026-12-11 03:36:47 - INFO - Starting genre table creation
+2026-12-11 03:36:47 - INFO - Genre table created successfully
+2026-12-11 03:36:47 - INFO - Genre table connection closed
+2026-12-11 03:36:47 - INFO - Starting movie table creation
+2026-12-11 03:36:47 - INFO - Movie table created successfully
+2026-12-11 03:36:47 - INFO - Movie table connection closed
+2026-12-11 03:36:47 - INFO - Starting movie_genre table creation
+2026-12-11 03:36:47 - INFO - Movie_genre table created successfully
+2026-12-11 03:36:47 - INFO - Movie_genre table connection closed
+2026-12-11 03:36:47 - INFO - Starting favorite table creation
+2026-12-11 03:36:47 - INFO - Favorite table created successfully
+2026-12-11 03:36:47 - INFO - Favorite table connection closed
+2026-12-11 03:36:47 - INFO - Starting subscription table creation
+2026-12-11 03:36:47 - INFO - Subscription table created successfully
+2026-12-11 03:36:47 - INFO - Subscription table connection closed
+2026-12-11 03:36:49 - INFO - User 1404375483 opened favorites menu
+2026-12-11 03:36:50 - INFO - Retrieved 4 favorite movies for user_id=1404375483
+2026-12-11 03:36:50 - INFO - Displaying 4 favorite movies to user 1404375483
+2026-12-11 03:36:58 - INFO - User 1404375483 returned to main menu
+2026-12-11 03:37:04 - INFO - User 1404375483 opened account menu
+2026-12-11 03:37:06 - INFO - User 1404375483 opened account edit menu
+2026-12-11 03:37:08 - INFO - User 1404375483 selected name editing
+2026-12-11 03:37:08 - INFO - User data retrieved successfully: user_id=1404375483
+2026-12-11 03:37:08 - INFO - User 1404375483 started changing account name
+2026-12-11 03:37:12 - INFO - User 1404375483 name updated successfully
+2026-12-11 03:37:12 - INFO - User 1404375483 successfully updated account name
+2026-12-11 03:37:22 - INFO - User 1404375483 selected phone number editing
+2026-12-11 03:37:22 - INFO - User data retrieved successfully: user_id=1404375483
+2026-12-11 03:37:22 - INFO - User 1404375483 started changing phone number
+2026-12-11 03:37:27 - INFO - User 1404375483 phone number updated successfully
+2026-12-11 03:37:27 - INFO - User 1404375483 successfully updated phone number
+2026-12-11 03:37:35 - INFO - User 1404375483 selected email editing
+2026-12-11 03:37:35 - INFO - User data retrieved successfully: user_id=1404375483
+2026-12-11 03:37:35 - INFO - User 1404375483 started changing email
+2026-12-11 03:37:41 - INFO - User 1404375483 email updated successfully
+2026-12-11 03:37:41 - INFO - User 1404375483 successfully updated email
